@@ -1,0 +1,33 @@
+Camille Martin
+Développeuse front-end React / TypeScript - 4 ans d'expérience
+camille.martin@example.com - Nantes
+
+Profil
+Développeuse front-end passionnée par les interfaces accessibles et performantes.
+Habituée à travailler main dans la main avec les designers et les équipes produit.
+
+Expérience professionnelle
+Développeuse front-end - ShopLine (e-commerce) - 2022 à aujourd'hui
+- Refonte du site e-commerce en Next.js et TypeScript, rendu côté serveur
+- Création d'une bibliothèque de composants React documentée dans Storybook
+- Intégration des maquettes Figma avec Tailwind CSS, responsive design
+- Amélioration de l'accessibilité web (audit RGAA, navigation clavier)
+- Tests unitaires avec Jest et tests end-to-end avec Cypress
+
+Développeuse web - Agence Pixel - 2020 à 2022
+- Développement d'applications React avec Redux pour des clients variés
+- Consommation d'APIs REST et GraphQL
+- Intégration HTML / CSS / Sass, déploiement sur Vercel
+
+Compétences techniques
+React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Redux, GraphQL, Jest,
+Cypress, Storybook, Figma, Git, Vite
+
+Formation
+Licence professionnelle Développement web - IUT de Nantes - 2020
+
+Langues
+Français (natif), Anglais (professionnel)
+
+Soft skills
+Créativité, curiosité, communication, travail en équipe.

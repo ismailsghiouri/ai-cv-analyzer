@@ -1,0 +1,23 @@
+Machine Learning Engineer (H/F) - CDI - Paris
+
+L'entreprise
+Start-up de la santé, nous développons des modèles d'IA pour l'aide au diagnostic.
+
+Vos missions
+- Entraîner et optimiser des modèles de deep learning avec PyTorch
+- Construire des pipelines de traitement d'images (computer vision, OpenCV)
+- Industrialiser les modèles : MLOps, suivi des expériences avec MLflow
+- Déployer les modèles en production avec Docker et Kubernetes sur Google Cloud Platform
+- Mettre en place des tests unitaires et du monitoring de la dérive des modèles
+
+Stack technique
+Python, PyTorch, scikit-learn, NumPy, Pandas, OpenCV, MLflow, Docker, Kubernetes, GCP
+
+Profil recherché
+- Diplôme d'ingénieur ou master en machine learning / intelligence artificielle
+- 3 ans d'expérience en machine learning appliqué
+- Solides bases en statistiques et en algèbre linéaire
+- Anglais courant (publications scientifiques)
+
+Soft skills
+Rigueur, curiosité et autonomie.

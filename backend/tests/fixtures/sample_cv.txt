@@ -1,0 +1,37 @@
+Camille Martin
+Développeuse back-end Python
+Lyon, camille.martin@example.com
+
+Profil
+Développeuse back-end avec 5 ans d'expérience dans la conception d'APIs REST et de
+plateformes data. Rigoureuse, autonome et à l'écoute, j'aime travailler en équipe
+et partager mes connaissances (mentoring de deux développeurs juniors).
+
+Compétences techniques
+Langages : Python, SQL, JavaScript (notions), Bash
+Frameworks : Django, Django REST Framework, FastAPI, Flask
+Bases de données : PostgreSQL, Redis, MongoDB
+Cloud & DevOps : AWS (EC2, S3, Lambda), Docker, docker-compose, GitLab CI, Terraform, Linux
+Data : Pandas, Apache Airflow, ETL
+Outils : Git, Jira, Confluence
+
+Expérience professionnelle
+
+2022 - aujourd'hui : Développeuse back-end senior, DataFlow (Lyon)
+Conception et développement d'APIs REST avec FastAPI et Pydantic pour une plateforme
+d'analyse de données. Migration d'une application Django monolithique vers des
+microservices conteneurisés avec Docker. Mise en place de pipelines CI/CD sur GitLab CI
+et de l'infrastructure AWS avec Terraform. Optimisation de requêtes PostgreSQL (temps de
+réponse divisé par 3). Méthodologie Agile Scrum, revue de code et tests unitaires avec pytest.
+
+2019 - 2022 : Développeuse Python, WebAgency (Paris)
+Développement d'applications web avec Django et PostgreSQL. Écriture de scripts d'ETL
+en Python et Pandas orchestrés avec Airflow. Mise en place de Celery et Redis pour les
+tâches asynchrones.
+
+Formation
+2019 : Master Informatique, Université Lyon 1
+
+Langues
+Anglais : courant (TOEIC 920)
+Espagnol : notions

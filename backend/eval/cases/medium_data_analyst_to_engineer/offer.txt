@@ -1,0 +1,24 @@
+Data Engineer (H/F) - CDI - Paris
+
+Qui sommes-nous ?
+Plateforme de mobilité urbaine, nous traitons chaque jour des millions de trajets.
+
+Vos missions
+- Concevoir et maintenir les pipelines de données (ETL) en Python et SQL
+- Orchestrer les traitements avec Apache Airflow
+- Traiter des volumes importants avec Apache Spark sur Databricks
+- Ingérer des flux temps réel depuis Apache Kafka
+- Modéliser les données du data warehouse avec dbt sur Snowflake
+- Déployer l'infrastructure sur AWS avec Terraform et Docker
+
+Stack technique
+Python, SQL, Airflow, Spark, Databricks, Kafka, dbt, Snowflake, AWS, Terraform, Docker
+
+Profil recherché
+- 3 ans d'expérience en data engineering ou en analyse de données avancée
+- Bonne maîtrise de Python et de SQL
+- Une première expérience de Power BI ou Tableau est un plus
+- Anglais professionnel
+
+Soft skills
+Rigueur, autonomie et esprit d'analyse.

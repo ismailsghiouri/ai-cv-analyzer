@@ -1,0 +1,32 @@
+Sarah Benali
+Data Analyst - 3 ans d'expérience
+sarah.benali@example.com - Paris
+
+Profil
+Data analyst orientée métier, j'aime transformer des données brutes en indicateurs
+utiles à la décision. Je souhaite évoluer vers le data engineering.
+
+Expérience professionnelle
+Data Analyst - RetailCo (grande distribution) - 2021 à aujourd'hui
+- Requêtes SQL complexes sur un data warehouse BigQuery
+- Conception de tableaux de bord Power BI pour les directions commerciales
+- Automatisation de rapports en Python (Pandas) et planification de scripts
+- Modélisation de données pour le reporting des ventes
+- Recueil des besoins auprès des équipes métier
+
+Chargée d'études statistiques - Institut Sondage+ - 2019 à 2021
+- Analyses statistiques sous R et Python
+- Data visualisation avec Tableau et Matplotlib
+- Préparation et nettoyage de données dans Microsoft Excel
+
+Compétences techniques
+SQL, Python, Pandas, BigQuery, Power BI, Tableau, R, Microsoft Excel, Git, Jupyter
+
+Formation
+Master Statistique et Data Science - Université Paris-Saclay - 2019
+
+Langues
+Français (natif), Anglais (courant)
+
+Soft skills
+Esprit d'analyse, rigueur, communication, esprit de synthèse.

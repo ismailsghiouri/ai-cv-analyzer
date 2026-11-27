@@ -1,0 +1,22 @@
+Développeur·se Front-end Vue.js (H/F) - CDI - Toulouse
+
+L'entreprise
+Agence digitale spécialisée dans les sites e-commerce et les applications web.
+
+Vos missions
+- Développer des interfaces web modernes en Vue.js et Nuxt
+- Intégrer les maquettes Figma en HTML, CSS et Sass avec un rendu responsive design
+- Optimiser le référencement et les performances des sites
+- Consommer des APIs REST et GraphQL
+- Écrire des tests unitaires avec Vitest et des tests end-to-end avec Playwright
+
+Stack technique
+JavaScript, TypeScript, Vue.js, Nuxt, HTML, CSS, Sass, Vite, Vitest, Playwright, Figma
+
+Profil recherché
+- 2 ans d'expérience en développement front-end
+- Sens du détail et de l'expérience utilisateur
+- Anglais technique
+
+Soft skills
+Créativité, curiosité et travail en équipe.

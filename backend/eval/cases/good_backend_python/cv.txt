@@ -1,0 +1,34 @@
+Thomas Leroy
+Développeur back-end Python - 6 ans d'expérience
+thomas.leroy@example.com - Lyon
+
+Profil
+Développeur back-end spécialisé en Python et en architectures microservices. J'aime
+concevoir des APIs robustes, bien testées et observables en production.
+
+Expérience professionnelle
+Développeur back-end senior - PayFlow (fintech) - 2021 à aujourd'hui
+- Conception et développement d'APIs REST en Python avec FastAPI et Pydantic
+- Migration d'un monolithe Django vers une architecture microservices sur Kubernetes
+- Traitement d'événements de paiement avec Apache Kafka et PostgreSQL
+- Mise en place de l'observabilité avec Prometheus et Grafana
+- Pipelines CI/CD sur GitHub Actions, infrastructure AWS gérée avec Terraform
+
+Développeur Python - DataSoft - 2018 à 2021
+- Développement d'une API Django REST Framework pour une plateforme logistique
+- Tâches asynchrones avec Celery et Redis
+- Écriture de tests unitaires et de tests d'intégration avec pytest
+- Revue de code et pair programming au sein d'une équipe Scrum
+
+Compétences techniques
+Python, FastAPI, Django, SQLAlchemy, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS,
+Terraform, GitHub Actions, pytest, Linux, Git
+
+Formation
+Master Informatique - Université Lyon 1 - 2018
+
+Langues
+Français (natif), Anglais (courant)
+
+Soft skills
+Autonomie, rigueur, travail en équipe, communication avec les équipes produit.

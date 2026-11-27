@@ -1,0 +1,30 @@
+Développeur·se Back-end Python Senior (H/F) - CDI - Paris (télétravail partiel)
+
+Qui sommes-nous ?
+Fintech en forte croissance, nous construisons une plateforme de paiement utilisée par
+plus de 2 000 entreprises en Europe.
+
+Vos missions
+- Concevoir et développer des APIs REST performantes en Python (FastAPI)
+- Faire évoluer notre architecture microservices déployée sur Kubernetes
+- Participer à la mise en place de l'observabilité (Prometheus, Grafana)
+- Contribuer aux pipelines CI/CD (GitHub Actions) et à l'infrastructure as code (Terraform)
+- Garantir la qualité du code : tests unitaires, tests d'intégration, revue de code
+
+Stack technique
+Python, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Terraform, GitHub Actions
+
+Profil recherché
+- 5 ans d'expérience minimum en développement back-end Python
+- Maîtrise de PostgreSQL et des architectures orientées événements (Kafka)
+- Expérience de Kubernetes (k8s) en production
+- Une connaissance de Go est un plus
+- Sensibilité aux enjeux de sécurité (OWASP)
+- Anglais professionnel indispensable
+
+Soft skills
+Esprit d'équipe, autonomie, rigueur et capacité d'adaptation. Vous savez communiquer
+clairement avec les équipes produit (bonne communication écrite et orale).
+
+Méthodologie
+Agile (Scrum), pair programming.

@@ -1,0 +1,32 @@
+# Render Blueprint for the backend API (https://render.com/docs/blueprint-spec).
+# The frontend is deployed on Vercel: see docs/DEPLOYMENT.md.
+services:
+  - type: web
+    name: ai-cv-analyzer-api
+    runtime: docker
+    dockerContext: ./backend
+    dockerfilePath: ./backend/Dockerfile
+    # torch + the embedding model use ~700 MB of RAM: 512 MB plans run out of memory.
+    plan: standard
+    region: frankfurt
+    healthCheckPath: /health
+    autoDeploy: true
+    # Only redeploy when the backend changes.
+    buildFilter:
+      paths:
+        - backend/**
+      ignoredPaths:
+        - backend/tests/**
+        - backend/eval/**
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false # secret: asked for in the dashboard when the Blueprint is created
+      - key: CORS_ORIGINS
+        sync: false # e.g. https://ai-cv-analyzer.vercel.app
+      - key: ANALYZE_RATE_LIMIT
+        value: 10/minute
+      - key: LOG_LEVEL
+        value: INFO
+      # Render's proxy sets X-Forwarded-For: trust it so rate limiting sees client IPs.
+      - key: FORWARDED_ALLOW_IPS
+        value: "*"

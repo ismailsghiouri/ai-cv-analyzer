@@ -1,0 +1,22 @@
+Développeur·se Front-end React (H/F) - CDI - Nantes ou télétravail
+
+L'entreprise
+Éditeur SaaS de gestion pour les commerces de proximité, 80 personnes.
+
+Vos missions
+- Développer de nouvelles fonctionnalités de notre application web en React et Next.js
+- Faire évoluer notre design system de composants (Storybook, Tailwind CSS)
+- Collaborer avec les designers à partir des maquettes Figma
+- Garantir la qualité : tests unitaires (Jest), tests end-to-end (Cypress)
+- Veiller à la performance et à l'accessibilité web de l'application
+
+Stack technique
+TypeScript, React, Next.js, Tailwind CSS, GraphQL, Jest, Cypress, Vercel
+
+Profil recherché
+- 3 ans d'expérience minimum en développement front-end React
+- Maîtrise de TypeScript et du responsive design
+- Anglais lu et écrit
+
+Soft skills
+Curiosité, travail en équipe et bonne communication.

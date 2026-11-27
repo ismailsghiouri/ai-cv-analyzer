@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "id": "good_backend_python",
+      "tier": "good",
+      "description": "Senior Python back-end developer applying to a Python back-end role with the same stack."
+    },
+    {
+      "id": "good_frontend_react",
+      "tier": "good",
+      "description": "React/TypeScript front-end developer applying to a React/Next.js front-end role."
+    },
+    {
+      "id": "medium_data_analyst_to_engineer",
+      "tier": "medium",
+      "description": "Data analyst (SQL, Python, BI) applying to a data engineer role (Spark, Airflow, Kafka)."
+    },
+    {
+      "id": "poor_marketing_vs_ml_engineer",
+      "tier": "poor",
+      "description": "Communication and marketing officer applying to a machine learning engineer role."
+    },
+    {
+      "id": "poor_embedded_vs_frontend",
+      "tier": "poor",
+      "description": "Embedded C/C++ engineer applying to a Vue.js front-end role."
+    }
+  ]
+}

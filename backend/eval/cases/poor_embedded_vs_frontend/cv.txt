@@ -1,0 +1,31 @@
+Nicolas Petit
+Ingénieur logiciel embarqué - 7 ans d'expérience
+nicolas.petit@example.com - Toulouse
+
+Profil
+Ingénieur logiciel embarqué temps réel, spécialisé dans les systèmes critiques pour
+l'aéronautique et l'automobile.
+
+Expérience professionnelle
+Ingénieur logiciel embarqué - AeroSystems - 2020 à aujourd'hui
+- Développement de logiciels embarqués temps réel en C sur microcontrôleurs ARM
+- Écriture de drivers bas niveau (SPI, I2C, CAN) sous FreeRTOS
+- Conformité aux normes DO-178C et MISRA C
+- Validation sur banc de test et analyse à l'oscilloscope
+
+Développeur C++ - AutoTech - 2017 à 2020
+- Développement de calculateurs automobiles en C++ (norme AUTOSAR)
+- Scripts de tests automatisés en Python
+- Intégration continue avec Jenkins, gestion de versions avec Git
+
+Compétences techniques
+C, C++, Assembleur, Python, FreeRTOS, Linux embarqué, Jenkins, Git, MATLAB
+
+Formation
+Diplôme d'ingénieur en systèmes embarqués - ENSEEIHT - 2017
+
+Langues
+Français (natif), Anglais (professionnel)
+
+Soft skills
+Rigueur, esprit d'analyse, résolution de problèmes.

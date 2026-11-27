@@ -1,0 +1,27 @@
+Développeur·se Back-end Python Senior (H/F) - CDI - Lyon
+
+Qui sommes-nous ?
+Scale-up de la fintech, nous opérons une plateforme de paiement pour des milliers de
+commerçants en Europe.
+
+Vos missions
+- Concevoir et développer des APIs REST performantes en Python (FastAPI)
+- Faire évoluer notre architecture microservices déployée sur Kubernetes
+- Traiter des flux d'événements avec Kafka et stocker les données dans PostgreSQL
+- Améliorer l'observabilité de la plateforme (Prometheus, Grafana)
+- Contribuer aux pipelines CI/CD (GitHub Actions) et à l'infrastructure as code (Terraform)
+- Garantir la qualité du code : tests unitaires, tests d'intégration, revue de code
+
+Stack technique
+Python, FastAPI, PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, Terraform
+
+Profil recherché
+- 5 ans d'expérience minimum en développement back-end Python
+- Expérience des architectures orientées événements
+- Anglais professionnel
+
+Soft skills
+Autonomie, rigueur et esprit d'équipe.
+
+Méthodologie
+Agile (Scrum), pair programming.
